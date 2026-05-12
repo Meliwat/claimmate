@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ClaimMate — understand any letter, offline</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="brand-name">ClaimMate</div>
+          <div class="brand-sub">Photograph any letter. Understand it. Act on it.</div>
+        </div>
+      </div>
+      <div class="status">
+        <span class="badge offline" id="net-badge" title="Nothing leaves your device. Everything runs locally with Gemma 4.">on-device</span>
+        <span class="model-status" id="model-status">model: loading…</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="left">
+        <div id="drop" class="drop">
+          <div class="drop-inner">
+            <div class="drop-icon" aria-hidden="true">📄</div>
+            <div class="drop-title">Drop a photo of your letter</div>
+            <div class="drop-sub">or pick one to try</div>
+            <label class="upload-btn" for="file-input">
+              <input id="file-input" type="file" accept="image/*" hidden />
+              Upload a photo
+            </label>
+            <div class="samples">
+              <div class="samples-label">or use a sample:</div>
+              <div class="sample-grid" id="sample-grid"></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="preview" class="preview hidden">
+          <img id="preview-img" alt="Your letter" />
+          <button id="clear-btn" class="ghost">Use a different letter</button>
+        </div>
+      </section>
+
+      <section class="right">
+        <div id="welcome" class="card welcome">
+          <div class="welcome-title">What this does</div>
+          <ul class="welcome-list">
+            <li><b>Reads the letter</b> — agency, dates, money owed, what they're saying.</li>
+            <li><b>Explains in plain English</b> — 6th-grade reading level.</li>
+            <li><b>Finds the deadlines</b> — and what happens if you miss them.</li>
+            <li><b>Tells you what to do next</b> — concrete steps in order.</li>
+            <li><b>Connects you to free legal help</b> — by your ZIP code.</li>
+          </ul>
+          <div class="welcome-foot">
+            Everything runs on this device with <b>Gemma 4</b>. No cloud. No sign-in. Works offline.
+          </div>
+        </div>
+
+        <div id="working" class="card working hidden">
+          <div class="spinner"></div>
+          <div class="working-title">Reading your letter…</div>
+          <div class="working-sub" id="working-sub">Vision pass on Gemma 4 (this runs locally on your device).</div>
+        </div>
+
+        <div id="result" class="result hidden"></div>
+      </section>
+    </main>
+
+    <footer class="footnote">
+      ClaimMate is not a lawyer. It explains what a letter says and points you to free legal help. Always verify before acting.
+    </footer>
+  </div>
+
+  <template id="result-template">
+    <div class="card stakes" data-stakes>
+      <div class="stakes-row">
+        <div class="stakes-pill" data-stakes-pill></div>
+        <div class="doc-type" data-doc-type></div>
+      </div>
+      <div class="one-line" data-one-line></div>
+      <div class="summary" data-summary></div>
+      <div class="meta">
+        <div><span class="meta-k">From:</span> <span data-sender></span></div>
+        <div><span class="meta-k">Issued:</span> <span data-issued></span></div>
+        <div><span class="meta-k">Case #:</span> <span data-refs></span></div>
+        <div><span class="meta-k">Language:</span> <span data-lang></span></div>
+      </div>
+    </div>
+
+    <div class="card deadlines hidden" data-deadlines-card>
+      <div class="card-title">⏰ Deadlines</div>
+      <div data-deadlines-list></div>
+      <button class="btn" data-export-cal>📅 Add all to my calendar</button>
+    </div>
+
+    <div class="card actions hidden" data-actions-card>
+      <div class="card-title">✅ What to do next</div>
+      <ol data-actions-list></ol>
+    </div>
+
+    <div class="card legal hidden" data-legal-card>
+      <div class="card-title">⚖️ You should talk to a lawyer (free help below)</div>
+      <div class="legal-reason" data-legal-reason></div>
+      <div class="zip-row">
+        <input type="text" id="zip-input" placeholder="Your ZIP code" maxlength="5" pattern="[0-9]*" inputmode="numeric" />
+        <button class="btn" data-find-legal>Find free legal help near me</button>
+      </div>
+      <div data-legal-results></div>
+    </div>
+
+    <div class="card draft" data-draft-card>
+      <div class="card-title">✉️ Draft a response</div>
+      <div class="draft-help">Tell ClaimMate your situation in your own words. It will write a short, respectful letter you can send.</div>
+      <textarea data-draft-input rows="3" placeholder="e.g. I didn't get the letter on time because I was in the hospital. I need more time."></textarea>
+      <button class="btn" data-draft-btn>Draft my response</button>
+      <pre class="draft-output hidden" data-draft-output></pre>
+    </div>
+
+    <div class="card translate" data-translate-card>
+      <div class="card-title">🌐 Read this in another language</div>
+      <div class="lang-row">
+        <button class="lang" data-lang-btn="Spanish">Español</button>
+        <button class="lang" data-lang-btn="Vietnamese">Tiếng Việt</button>
+        <button class="lang" data-lang-btn="Simplified Chinese">中文</button>
+        <button class="lang" data-lang-btn="Haitian Creole">Kreyòl</button>
+        <button class="lang" data-lang-btn="Arabic">العربية</button>
+      </div>
+      <div class="translate-output hidden" data-translate-output></div>
+    </div>
+
+    <details class="card raw">
+      <summary>show raw model output (debug)</summary>
+      <pre data-raw></pre>
+      <div class="perf" data-perf></div>
+    </details>
+  </template>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

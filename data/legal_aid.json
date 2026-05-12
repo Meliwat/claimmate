@@ -1,0 +1,320 @@
+{
+  "_source": "Public listings from Legal Services Corporation (lsc.gov) and state bar legal aid directories. As of 2026-05-12. Phone numbers and websites may change — verify before relying on them.",
+  "_disclaimer": "ClaimMate is not a substitute for licensed legal advice. These referrals are starting points.",
+  "national": [
+    {
+      "name": "LawHelp.org (LSC)",
+      "phone": "",
+      "website": "https://www.lawhelp.org",
+      "states": [],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt", "immigration", "snap", "medicaid", "education"],
+      "notes": "Find free legal help in your state by ZIP code."
+    },
+    {
+      "name": "Legal Services Corporation Find Legal Aid",
+      "phone": "",
+      "website": "https://www.lsc.gov/about-lsc/what-legal-aid/find-legal-aid",
+      "states": [],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt", "immigration"],
+      "notes": "Official LSC directory of grantee organizations."
+    },
+    {
+      "name": "Immigration Advocates Network National Immigration Legal Services Directory",
+      "phone": "",
+      "website": "https://www.immigrationadvocates.org/nonprofit/legaldirectory/",
+      "states": [],
+      "services": ["immigration"],
+      "notes": "Free or low-cost nonprofit immigration legal services nationwide."
+    },
+    {
+      "name": "211",
+      "phone": "211",
+      "website": "https://www.211.org",
+      "states": [],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt", "education", "snap", "medicaid"],
+      "notes": "Dial 211 from any US phone for local social services referrals, 24/7."
+    },
+    {
+      "name": "Eldercare Locator",
+      "phone": "1-800-677-1116",
+      "website": "https://eldercare.acl.gov",
+      "states": [],
+      "services": ["public_benefits", "medicaid"],
+      "notes": "Free help for older adults including legal aid referrals."
+    }
+  ],
+  "orgs": [
+    {
+      "name": "LawHelp.org (LSC)",
+      "phone": "",
+      "website": "https://www.lawhelp.org",
+      "states": [],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt", "immigration", "snap", "medicaid", "education"],
+      "notes": "Find free legal help in your state by ZIP code."
+    },
+    {
+      "name": "211 Helpline",
+      "phone": "211",
+      "website": "https://www.211.org",
+      "states": [],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt", "education", "snap", "medicaid"],
+      "notes": "Dial 211 from any US phone for local referrals, 24/7."
+    },
+    {
+      "name": "Bay Area Legal Aid",
+      "phone": "1-800-551-5554",
+      "website": "https://baylegal.org",
+      "states": ["CA"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Free civil legal services in 7 Bay Area counties."
+    },
+    {
+      "name": "Legal Aid Foundation of Los Angeles",
+      "phone": "1-800-399-4529",
+      "website": "https://lafla.org",
+      "states": ["CA"],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt", "immigration"],
+      "notes": "Serves LA County."
+    },
+    {
+      "name": "Legal Services NYC",
+      "phone": "1-917-661-4500",
+      "website": "https://www.legalservicesnyc.org",
+      "states": ["NY"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt", "immigration"],
+      "notes": "Largest provider of free civil legal services in NYC."
+    },
+    {
+      "name": "The Legal Aid Society (NYC)",
+      "phone": "1-212-577-3300",
+      "website": "https://legalaidnyc.org",
+      "states": ["NY"],
+      "services": ["housing", "eviction", "public_benefits", "family", "civil_court", "immigration"],
+      "notes": "Civil, criminal, and juvenile representation in NYC."
+    },
+    {
+      "name": "Texas Legal Services Center",
+      "phone": "1-800-622-2520",
+      "website": "https://tlsc.org",
+      "states": ["TX"],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt"],
+      "notes": "Statewide legal aid hotline for low-income Texans."
+    },
+    {
+      "name": "Lone Star Legal Aid",
+      "phone": "1-800-733-8394",
+      "website": "https://www.lonestarlegal.org",
+      "states": ["TX"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves East Texas, Houston, Beaumont."
+    },
+    {
+      "name": "Florida Rural Legal Services",
+      "phone": "1-863-688-7376",
+      "website": "https://www.frls.org",
+      "states": ["FL"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves rural Florida counties."
+    },
+    {
+      "name": "Bay Area Legal Services (FL)",
+      "phone": "1-800-625-2257",
+      "website": "https://www.bals.org",
+      "states": ["FL"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves Tampa Bay region."
+    },
+    {
+      "name": "Legal Aid Society of Mid-New York",
+      "phone": "1-877-777-6152",
+      "website": "https://www.lasmny.org",
+      "states": ["NY"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves 13 counties of central NY."
+    },
+    {
+      "name": "Land of Lincoln Legal Aid",
+      "phone": "1-877-342-7891",
+      "website": "https://www.lincolnlegal.org",
+      "states": ["IL"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves 65 counties in central and southern Illinois."
+    },
+    {
+      "name": "Legal Aid Chicago",
+      "phone": "1-312-341-1070",
+      "website": "https://www.legalaidchicago.org",
+      "states": ["IL"],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt", "immigration"],
+      "notes": "Serves Cook County."
+    },
+    {
+      "name": "Michigan Legal Help",
+      "phone": "",
+      "website": "https://michiganlegalhelp.org",
+      "states": ["MI"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Online self-help and statewide legal aid referrals."
+    },
+    {
+      "name": "Legal Aid of Western Michigan",
+      "phone": "1-616-774-0672",
+      "website": "https://www.lawestmi.org",
+      "states": ["MI"],
+      "services": ["housing", "eviction", "public_benefits", "family"],
+      "notes": "Serves western Michigan."
+    },
+    {
+      "name": "Atlanta Legal Aid Society",
+      "phone": "1-404-524-5811",
+      "website": "https://atlantalegalaid.org",
+      "states": ["GA"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves 5 metro Atlanta counties."
+    },
+    {
+      "name": "Georgia Legal Services Program",
+      "phone": "1-833-457-7529",
+      "website": "https://www.glsp.org",
+      "states": ["GA"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves 154 counties outside metro Atlanta."
+    },
+    {
+      "name": "MidPenn Legal Services",
+      "phone": "1-800-326-9177",
+      "website": "https://www.midpenn.org",
+      "states": ["PA"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves central Pennsylvania."
+    },
+    {
+      "name": "Community Legal Services of Philadelphia",
+      "phone": "1-215-981-3700",
+      "website": "https://clsphila.org",
+      "states": ["PA"],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt"],
+      "notes": "Serves Philadelphia."
+    },
+    {
+      "name": "Mountain State Justice (WV)",
+      "phone": "1-304-326-0188",
+      "website": "https://mountainstatejustice.org",
+      "states": ["WV"],
+      "services": ["housing", "eviction", "consumer_debt", "public_benefits"],
+      "notes": "Statewide West Virginia."
+    },
+    {
+      "name": "Legal Aid of NorthWest Texas",
+      "phone": "1-888-529-5277",
+      "website": "https://www.lanwt.org",
+      "states": ["TX"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves North & West Texas."
+    },
+    {
+      "name": "Indiana Legal Services",
+      "phone": "1-844-243-8570",
+      "website": "https://www.indianalegalservices.org",
+      "states": ["IN"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Statewide Indiana."
+    },
+    {
+      "name": "Legal Aid Society of Cleveland",
+      "phone": "1-888-817-3777",
+      "website": "https://www.lasclev.org",
+      "states": ["OH"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Serves northeast Ohio."
+    },
+    {
+      "name": "Ohio Legal Help",
+      "phone": "",
+      "website": "https://www.ohiolegalhelp.org",
+      "states": ["OH"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Statewide self-help and referrals."
+    },
+    {
+      "name": "Connecticut Legal Services",
+      "phone": "1-800-453-3320",
+      "website": "https://ctlegal.org",
+      "states": ["CT"],
+      "services": ["housing", "eviction", "public_benefits", "family"],
+      "notes": "Statewide Connecticut."
+    },
+    {
+      "name": "Massachusetts Legal Aid (MassLegalHelp)",
+      "phone": "",
+      "website": "https://www.masslegalhelp.org",
+      "states": ["MA"],
+      "services": ["housing", "eviction", "public_benefits", "family"],
+      "notes": "Self-help portal + statewide referrals."
+    },
+    {
+      "name": "Maryland Legal Aid",
+      "phone": "1-410-951-7777",
+      "website": "https://www.mdlab.org",
+      "states": ["MD"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Statewide Maryland."
+    },
+    {
+      "name": "Virginia Legal Aid Society",
+      "phone": "1-866-LeglAid",
+      "website": "https://www.vlas.org",
+      "states": ["VA"],
+      "services": ["housing", "eviction", "public_benefits", "family"],
+      "notes": "Serves central and southern Virginia."
+    },
+    {
+      "name": "Legal Aid Services of Oklahoma",
+      "phone": "1-888-534-5243",
+      "website": "https://www.legalaidok.org",
+      "states": ["OK"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt"],
+      "notes": "Statewide Oklahoma."
+    },
+    {
+      "name": "Northwest Justice Project",
+      "phone": "1-888-201-1014",
+      "website": "https://nwjustice.org",
+      "states": ["WA"],
+      "services": ["housing", "eviction", "public_benefits", "family", "consumer_debt", "immigration"],
+      "notes": "Statewide Washington — CLEAR hotline."
+    },
+    {
+      "name": "Oregon Law Center",
+      "phone": "1-503-473-8330",
+      "website": "https://oregonlawcenter.org",
+      "states": ["OR"],
+      "services": ["housing", "eviction", "public_benefits", "consumer_debt"],
+      "notes": "Statewide Oregon."
+    },
+    {
+      "name": "Disability Rights Education & Defense Fund",
+      "phone": "1-510-644-2555",
+      "website": "https://dredf.org",
+      "states": [],
+      "services": ["education", "public_benefits"],
+      "notes": "National disability rights, civil rights, and accessibility."
+    },
+    {
+      "name": "Immigration Advocates Network (Directory)",
+      "phone": "",
+      "website": "https://www.immigrationadvocates.org/nonprofit/legaldirectory/",
+      "states": [],
+      "services": ["immigration"],
+      "notes": "Searchable national directory of nonprofit immigration legal help."
+    },
+    {
+      "name": "CLINIC (Catholic Legal Immigration Network)",
+      "phone": "1-301-565-4800",
+      "website": "https://www.cliniclegal.org",
+      "states": [],
+      "services": ["immigration"],
+      "notes": "Largest network of nonprofit immigration legal services in the US."
+    }
+  ]
+}
